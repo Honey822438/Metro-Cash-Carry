@@ -1,0 +1,33 @@
+# Root .gitignore for Metro Cash & Carry Clone
+
+# Dependencies
+**/node_modules/
+**/package-lock.json
+**/yarn.lock
+
+# Environment Variables (CRITICAL: Do not remove)
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Docker
+.dockerignore
+**/docker-volumes/
+postgres_data/
+
+# Build & Output
+**/build/
+**/dist/
+**/.next/
+**/out/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Prisma
+**/generated/
+**/prisma/migrations/
